@@ -2,7 +2,7 @@ import {useNavigate} from 'react-router-dom'
 import {useState} from 'react'
 import './index.css'
 
-const Signup = () => {
+function Signup() {
   const [agency, setAgency] = useState('yes')
   const navigate = useNavigate()
   const createAccount = () =>{

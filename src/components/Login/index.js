@@ -1,7 +1,7 @@
 import {useNavigate} from 'react-router-dom'
 import './index.css'
 
-const Login = () => {
+function Login() {
    const navigate = useNavigate() 
 
    const onLogin = () =>{

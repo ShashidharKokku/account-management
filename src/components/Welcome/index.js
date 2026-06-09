@@ -1,7 +1,7 @@
 import {useNavigate} from 'react-router-dom'
 import './index.css'
 
-const Welcome = () => {
+function Welcome() {
     const navigate = useNavigate()
     const createAcc = () =>{
       navigate('/signup')
